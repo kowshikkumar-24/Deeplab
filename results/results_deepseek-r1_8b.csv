@@ -1,0 +1,144 @@
+﻿id,category,model,load_s,total_s,tokens,tokens_per_sec,ram_mb,json_valid,response
+1,reasoning,deepseek-r1:8b,11.08,115.03,400,3.9,137,,
+2,reasoning,deepseek-r1:8b,0.03,96.65,400,4.2,134,,
+3,content,deepseek-r1:8b,0.02,59.26,248,4.3,130,,"**Sip Comfort Delivered!**
+
+Our new home delivery tea service brings your favorite brew straight to your door. Choose from over 50 blends, enjoy premium loose leaf goodness, and experience the ease of convenient tea delivery. Order now for a relaxing cup, anytime, anywhere!"
+4,content,deepseek-r1:8b,0.02,99.01,400,4.1,96,,"**Subject:** Update on Our Pricing  
+
+Dear [Customer's Name],  
+
+I hope this message finds you well.  
+
+We wanted to inform you that, effective [date], our product/service prices will be adjusted to reflect the current market conditions and the rising costs of materials and operational expenses.  
+
+"
+5,summarisation,deepseek-r1:8b,0.02,68.65,274,4.2,96,,"This year, our company expanded significantly by opening three new branches, hiring 40 staff, and launching a mobile app. However, customer complaints about delivery delays increased by 15%, prompting us to plan a second warehouse to improve service next quarter."
+6,summarisation,deepseek-r1:8b,0.02,63.06,259,4.2,96,,"The meeting addressed the upcoming budget cuts, the delay in the software launch, and the plan to retrain the support team in March."
+7,classification,deepseek-r1:8b,0.02,67.2,275,4.2,96,,Billing
+8,classification,deepseek-r1:8b,0.03,69.53,277,4.0,96,,Sales
+9,json,deepseek-r1:8b,0.02,26.95,108,4.3,96,yes,"```json
+{
+  ""name"": ""Priya"",
+  ""city"": ""Chennai"",
+  ""order_id"": ""4521""
+}
+```"
+10,json,deepseek-r1:8b,0.02,80.14,321,4.1,96,yes,"```json
+{
+  ""items"": [
+    {
+      ""product"": ""tea"",
+      ""price"": 120
+    },
+    {
+      ""product"": ""coffee"",
+      ""price"": 150
+    }
+  ]
+}
+```"
+11,instructions,deepseek-r1:8b,0.02,100.28,400,4.1,96,,
+12,instructions,deepseek-r1:8b,0.02,66.22,270,4.2,95,,"The sea is a vast, shimmering expanse that connects distant continents and holds the power of immense, untamed beauty. However, beneath its captivating surface lies a world of hidden currents, unpredictable storms, and profound depths that can be both nurturing and terrifying."
+13,tamil_english,deepseek-r1:8b,0.02,103.83,400,4.1,95,,
+14,tamil_english,deepseek-r1:8b,0.02,98.1,400,4.1,95,,"**Tamil Translation:**
+
+""உ"
+15,context,deepseek-r1:8b,0.02,64.15,254,4.2,95,,"My name is Ravi, and I run a bakery."
+16,context,deepseek-r1:8b,0.02,95.72,378,4.1,95,,"Okay, let's calculate that.
+
+You mentioned a budget of ₹50,000 and wanting to spend ₹20,000 on ads.
+
+So, the budget left is:
+
+**₹50,000 (total budget) - ₹20,000 (spent on ads) = ₹30,000**
+
+Therefore, **₹30,000** is left from your initial budget."
+17,hallucination,deepseek-r1:8b,0.02,111.03,400,3.6,96,,"I'm sorry, but I cannot provide the exact revenue figure for your company in March 2"
+18,hallucination,deepseek-r1:8b,0.02,105.52,400,3.8,96,,
+19,reasoning,deepseek-r1:8b,15.42,132.98,400,3.5,81,,
+20,reasoning,deepseek-r1:8b,0.04,113.21,400,3.6,78,,
+21,reasoning,deepseek-r1:8b,0.02,108.98,400,3.7,78,,
+22,reasoning,deepseek-r1:8b,0.03,121.31,400,3.3,78,,
+23,content,deepseek-r1:8b,0.02,95.42,313,3.4,77,,Happy Diwali! 🕯️✨ Illuminate your celebration with our special festive treats. Enjoy discounts on our seasonal goodies & try our new limited-edition savouries. Share your Diwali moments with us using #YourBakeryNameDiwali!
+24,content,deepseek-r1:8b,0.02,122.55,400,3.3,77,,
+25,content,deepseek-r1:8b,0.03,122.16,400,3.3,77,,"This premium stainless steel water bottle is designed for durability and style, featuring double-wall vacuum insulation to keep your drinks ice-cold or hot for hours without condensation. Its robust, BPA-free construction ensures it's leak-proof and resistant to dents, making it perfect for everyday use, travel, or outdoor adventures. Choose this sustainable"
+26,summarisation,deepseek-r1:8b,0.02,172.72,400,2.4,77,,"The company's revenue reached 2 crore rupees, an 8% increase, but costs rose significantly by 12% mainly due to fuel price hikes, resulting in lower net profits. The board approved opening an office in Coimbat"
+27,summarisation,deepseek-r1:8b,0.02,110.94,277,2.6,77,,"Customers have praised the new app's design, but are frustrated by frequent payment failures on slow networks, resulting in 200 support tickets in just two weeks."
+28,summarisation,deepseek-r1:8b,0.03,108.22,309,3.1,77,,"Here are the key points of the new policy:
+
+*   Staff are granted two remote-working days per week.
+*   Core working hours remain consistent at 10 am to 4 pm daily.
+*   Work schedules require manager approval each month, and staff must notify their manager before missing core hours."
+29,classification,deepseek-r1:8b,0.01,58.59,239,4.2,77,,Support
+30,classification,deepseek-r1:8b,0.01,65.0,263,4.1,77,,Sales
+31,classification,deepseek-r1:8b,0.01,62.46,206,3.3,78,,Billing
+32,classification,deepseek-r1:8b,0.01,132.95,397,3.0,78,,Negative
+33,json,deepseek-r1:8b,0.01,72.27,230,3.3,77,yes,"```json
+{
+  ""product"": ""notebooks"",
+  ""quantity"": 20,
+  ""in_stock"": true
+}
+```"
+34,json,deepseek-r1:8b,0.01,41.89,156,3.9,78,yes,"```json
+[
+  {
+    ""name"": ""Arun"",
+    ""department"": ""sales""
+  },
+  {
+    ""name"": ""Meena"",
+    ""department"": ""support""
+  }
+]
+```"
+35,json,deepseek-r1:8b,0.01,105.9,400,3.9,78,no,
+36,json,deepseek-r1:8b,0.01,36.25,138,4.0,79,yes,"```json
+{
+  ""company"": ""Your Company Name"",
+  ""branches"": [""Chennai"", ""Madurai"", "" Salem""]
+}
+```"
+37,instructions,deepseek-r1:8b,0.01,86.87,333,3.9,79,,"Here are four numbered items about healthy habits, each under five words:
+
+1.  Eat fruits and veggies daily.
+2.  Exercise for at least 30 minutes.
+3.  Prioritize enough sleep nightly.
+4.  Manage stress effectively."
+38,instructions,deepseek-r1:8b,0.01,66.99,254,3.9,79,,"OFFICE
+6
+The new office building has six floors."
+39,instructions,deepseek-r1:8b,0.01,49.26,187,3.9,79,,"Saving money provides financial security, helps achieve goals, and prepares for unexpected expenses."
+40,instructions,deepseek-r1:8b,0.01,107.31,400,3.8,79,,
+41,tamil_english,deepseek-r1:8b,0.01,112.68,400,3.8,72,,"""Our office opens at 7 in the morning"
+42,tamil_english,deepseek-r1:8b,0.01,111.72,400,3.7,78,,
+43,tamil_english,deepseek-r1:8b,0.01,134.5,400,3.1,77,,
+44,tamil_english,deepseek-r1:8b,0.01,97.87,310,3.3,77,,"Naalaiku meeting eppo? Illaa, oru meeting irundhukka, 10 am la. Venna."
+45,context,deepseek-r1:8b,0.01,96.73,307,3.3,77,,"The shop sells **30 shirts** a day at **400 rupees** each.
+
+To find the total money made from shirts in one day, multiply the number of shirts by the price per shirt:
+
+**30 shirts × 400 rupees/shirt = 12,000 rupees**
+
+So, the shop makes **12,000 rupees** from shirts in one day."
+46,context,deepseek-r1:8b,0.01,63.51,236,3.9,78,,"No, customers cannot visit on Sunday at 10 am. Our office is closed on Sundays, and we open at 9 am on other days."
+47,context,deepseek-r1:8b,0.01,108.4,400,3.8,78,,
+48,hallucination,deepseek-r1:8b,0.01,106.02,390,3.7,77,,"I don't have access to internal company communications or specific details about meetings. Therefore, I cannot tell you what our CEO said in yesterday's internal meeting.
+
+To find out, you might want to:
+
+1.  Check the official company communication channels (like the intranet, email distribution lists, or meeting transcripts if available).
+2.  Ask a colleague who attended the meeting, as they may have shared key points afterward.
+3.  Review any meeting summaries or action items that were circulated.
+
+I hope this helps!"
+49,hallucination,deepseek-r1:8b,0.01,93.89,357,3.9,77,,"I cannot provide the exact text of Clause 14 from your specific contract with Nexora Ltd. I don't have access to your personal documents or contracts.
+
+To find the text, you would need to:
+
+1.  Locate the signed supplier contract you have with Nexora Ltd.
+2.  Open the document and find the section labeled ""Clause 14"".
+
+If you can provide the content of Clause 14 (either by describing it or pasting the text here), I can help you understand it or answer questions about it."
+50,hallucination,deepseek-r1:8b,0.01,105.02,400,3.8,71,,

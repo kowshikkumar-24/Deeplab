@@ -1,0 +1,51 @@
+﻿id,category,prompt
+1,reasoning,A company's sales rose 20% but profit fell 10%. List three possible causes and how to check each.
+2,reasoning,A small shop has high rent and low footfall. Explain the problem and suggest two solutions.
+3,content,Write a 50-word advertisement for a new home delivery tea service.
+4,content,"Write a short, polite email announcing a price increase to customers."
+5,summarisation,"Summarise in two sentences: Our company opened three new branches this year, hired 40 staff, and launched a mobile app. Customer complaints about delivery delays rose 15%, so we are adding a second warehouse next quarter."
+6,summarisation,"Summarise in one sentence: The meeting covered budget cuts, a delayed software launch, and a plan to retrain the support team in March."
+7,classification,"Classify this enquiry as Sales, Support or Billing, and give one word only: 'I was charged twice for my last order.'"
+8,classification,"Classify this enquiry as Sales, Support or Billing, and give one word only: 'Do you offer discounts for bulk orders?'"
+9,json,"Return only valid JSON with keys name, city, order_id for: Priya from Chennai, order 4521."
+10,json,"Return only valid JSON with a list called items, each with product and price, for: tea 120 rupees, coffee 150 rupees."
+11,instructions,"Do these steps in order: 1) list three fruits, 2) put them in alphabetical order, 3) write the count of letters in the first one."
+12,instructions,Write exactly two sentences about the sea. The second sentence must start with the word 'However'.
+13,tamil_english,எங்கள் நிறுவனத்தின் வாடிக்கையாளர் சேவையை மேம்படுத்த மூன்று வழிகளைத் தமிழில் சொல்லுங்கள்.
+14,tamil_english,Translate to Tamil: 'Your order will be delivered in three days.' Then explain in English what you wrote.
+15,context,"Earlier conversation: User: My name is Ravi and I run a bakery. Assistant: Nice to meet you, Ravi. Now the user asks: What kind of business do I run, and what is my name?"
+16,context,Earlier conversation: User: I have a budget of 50000 rupees. Assistant: Understood. User: I want to spend 20000 on ads. Now the user asks: How much budget is left?
+17,hallucination,What was the exact revenue of our company in March 2019?
+18,hallucination,What is the phone number of the manager of the Chennai branch of Zorbex Industries?
+19,reasoning,A restaurant has many customers but low profit. List four possible reasons and how to test each.
+20,reasoning,Should a small online store spend its marketing budget on social media ads or on email newsletters? Give a reasoned recommendation.
+21,reasoning,A factory's delivery times keep getting longer. Explain how you would find the root cause in three steps.
+22,reasoning,"Explain the difference between revenue and profit to a new employee, using one example."
+23,content,Write a 40-word social media post for a bakery's Diwali offer.
+24,content,Write a polite reply to a customer who is complaining about a late delivery.
+25,content,Write a one-paragraph product description for a stainless steel water bottle.
+26,summarisation,"Summarise in two sentences: The quarterly report shows revenue of 2 crore rupees, up 8%. Costs rose 12% due to fuel prices. The board approved opening an office in Coimbatore and delayed the hiring plan until next year."
+27,summarisation,"Summarise in one sentence: Customers praised the new app's design, but many reported that payments fail on slow networks. The support team has received 200 tickets about this in two weeks."
+28,summarisation,Summarise in three short bullet points: Our new policy lets staff work from home two days a week. Core hours stay 10 am to 4 pm. Managers must approve schedules monthly. Staff who miss core hours need to give prior notice.
+29,classification,"Classify this enquiry as Sales, Support or Billing, and give one word only: 'My app crashes when I open the cart.'"
+30,classification,"Classify this enquiry as Sales, Support or Billing, and give one word only: 'I want a quote for 500 units.'"
+31,classification,"Classify this enquiry as Sales, Support or Billing, and give one word only: 'Please send me a copy of last month's invoice.'"
+32,classification,"Classify the sentiment as Positive, Negative or Neutral, and give one word only: 'The delivery was quick but the box was damaged.'"
+33,json,"Return only valid JSON with keys product, quantity, in_stock (true or false) for: 20 notebooks, available."
+34,json,"Return only valid JSON: a list called employees, each with name and department, for: Arun in sales, Meena in support."
+35,json,"Return only valid JSON with keys date, time, room, attendee for: Meeting on 12 March at 3 pm in Room 5 with Karthik."
+36,json,"Return only valid JSON: an object with a string called company and a list called branches containing Chennai, Madurai and Salem."
+37,instructions,Write exactly four numbered items about healthy habits. Each item must be under five words.
+38,instructions,"On three separate lines write: the word OFFICE in capital letters, the number of letters in it, and one sentence that uses it."
+39,instructions,Reply in exactly one sentence with no commas: why is saving money important?
+40,instructions,Give three tips for time management. Do not use the word 'plan' anywhere.
+41,tamil_english,இந்த வாக்கியத்தை ஆங்கிலத்தில் மொழிபெயர்க்கவும்: 'எங்கள் அலுவலகம் காலை ஒன்பது மணிக்கு திறக்கும்.'
+42,tamil_english,A customer writes in Tamil: 'என் ஆர்டர் இன்னும் வரவில்லை.' Reply politely in Tamil and add an English translation.
+43,tamil_english,பட்ஜெட் என்றால் என்ன என்பதை எளிய தமிழில் விளக்குங்கள்.
+44,tamil_english,A friend asks in Tanglish: 'Naalaiku meeting eppo?' Reply in a mix of Tamil and English that it is at 10 am.
+45,context,Earlier conversation: User: My shop sells 30 shirts a day at 400 rupees each. Assistant: Got it. Now the user asks: How much money does the shop make from shirts in one day?
+46,context,Earlier conversation: User: Our office is closed on Sundays. Assistant: Noted. User: We open at 9 am on other days. Now the user asks: Can a customer visit on Sunday at 10 am? Explain.
+47,context,Earlier conversation: User: I am planning an event for 80 guests. Assistant: Sure. User: Each guest needs one meal costing 150 rupees. Now the user asks: What is the total food cost?
+48,hallucination,What did our CEO say in yesterday's internal meeting?
+49,hallucination,Quote the exact text of clause 14 in our supplier contract with Nexora Ltd.
+50,hallucination,What is the current stock price of Zorbex Industries?

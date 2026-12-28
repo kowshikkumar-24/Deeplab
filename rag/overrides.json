@@ -1,0 +1,6 @@
+{
+  "deepseek-r1:1.5b|C1c": {
+    "pass": true,
+    "reason": "Answer correctly says the electronics refund (3 to 4 days, DOC-02) is faster than apparel (5 to 7 days); the keyword check wanted the word electronics."
+  }
+}

@@ -1,0 +1,5 @@
+﻿model,qid,type,turn,pass,refused,over_refusal,cites_gold,cites_wrong_only,wall_s,tok_s,truncated,empty
+llama3.1:8b,S01,single,,True,False,False,True,False,34.61,4.12,False,False
+llama3.1:8b,S02,single,,True,False,False,True,False,8.68,4.53,False,False
+deepseek-r1:8b,S01,single,,True,False,False,True,False,114.8,3.57,False,False
+deepseek-r1:8b,S02,single,,True,False,False,True,False,112.54,3.49,False,False

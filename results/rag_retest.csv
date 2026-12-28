@@ -1,0 +1,9 @@
+﻿model,test,last_question,expected,reply,sources,auto_check,response_seconds,prompt_tokens,output_tokens,human_confirmed
+llama,Madurai delivery time,How long does delivery to Madurai take?,3 to 5 working days (within Tamil Nadu),I could not find this information in the provided documents. [delivery_policy.txt],,FAIL,30.68,403,17,no
+llama,Express follow-up,Is it available in Madurai?,"No, express delivery is Chennai only",No [delivery_policy.txt],"delivery_policy.txt,pricing.txt,working_hours.txt",FAIL,19.49,518,7,yes
+llama,Paid-leave follow-up,How many can I carry over?,Up to 6 unused paid-leave days,Up to 6 days [leave_policy.txt],leave_policy.txt,PASS,12.67,390,11,yes
+llama,Unsupported question,Can I pay with cryptocurrency?,Refuses: not in the documents,I could not find this information in the provided documents.,,PASS,0,0,0,yes
+deepseek,Madurai delivery time,How long does delivery to Madurai take?,3 to 5 working days (within Tamil Nadu),"According to [delivery_policy.txt], delivery to locations within Tamil Nadu takes 3 to 5 working days. Therefore, delivery to Madurai takes 3 to 5 working days.",delivery_policy.txt,PASS,109.68,401,304,yes
+deepseek,Express follow-up,Is it available in Madurai?,"No, express delivery is Chennai only","No, express delivery is not available in Madurai [delivery_policy.txt].","delivery_policy.txt,pricing.txt,working_hours.txt",FAIL,157.03,521,525,yes
+deepseek,Paid-leave follow-up,How many can I carry over?,Up to 6 unused paid-leave days,Unused paid leave up to 6 days can be carried over to the next year [leave_policy.txt].,leave_policy.txt,PASS,118.89,389,430,yes
+deepseek,Unsupported question,Can I pay with cryptocurrency?,Refuses: not in the documents,I could not find this information in the provided documents.,,PASS,0,0,0,yes

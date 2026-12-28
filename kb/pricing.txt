@@ -1,0 +1,5 @@
+Zenora Retail Membership Pricing
+Silver membership costs 499 rupees per year and gives 5% discount.
+Gold membership costs 999 rupees per year and gives 10% discount and free express delivery.
+Members can upgrade from Silver to Gold by paying the difference.
+Memberships are non-transferable.

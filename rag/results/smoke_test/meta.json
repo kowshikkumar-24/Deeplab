@@ -1,0 +1,22 @@
+{
+  "run_id": "smoke_test",
+  "mode": "rag",
+  "models": [
+    "llama3.1:8b",
+    "deepseek-r1:8b"
+  ],
+  "options": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "k": 3,
+  "history_turns": 2,
+  "min_score": null,
+  "system_prompt": "You are an assistant for Marina Mart, an online retailer. Answer the question using only the information in the provided context. Cite the document id in square brackets, for example [DOC-03]. If the context does not contain the answer, reply exactly: I could not find that in the knowledge base. Do not use outside knowledge.",
+  "ollama_version": "0.40.25",
+  "n_questions": 2,
+  "started": "2026-12-24T20:54:43"
+}

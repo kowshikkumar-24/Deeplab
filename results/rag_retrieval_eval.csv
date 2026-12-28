@@ -1,0 +1,19 @@
+﻿id,type,query,gold_source,top_sources,top_score,result
+1,answerable,How many days do I have to ask for a refund?,refund_policy.txt,"refund_policy.txt,refund_policy.txt,refund_policy.txt",0.292,rank 1
+2,answerable,What is the delivery fee for an order of 700 rupees?,delivery_policy.txt,"delivery_policy.txt,delivery_policy.txt,delivery_policy.txt",0.431,rank 1
+3,answerable,How much does Gold membership cost and what does it include?,pricing.txt,"pricing.txt,pricing.txt,pricing.txt",0.437,rank 1
+4,answerable,Is the store open on Sunday?,working_hours.txt,"working_hours.txt,delivery_policy.txt,working_hours.txt",0.37,rank 1
+5,answerable,How many days of sick leave do employees get?,leave_policy.txt,"leave_policy.txt,leave_policy.txt,leave_policy.txt",0.414,rank 1
+6,answerable,Where is the head office?,working_hours.txt,"working_hours.txt,working_hours.txt,working_hours.txt",0.412,rank 1
+7,answerable,How long does delivery to Madurai take?,delivery_policy.txt,"delivery_policy.txt,delivery_policy.txt,delivery_policy.txt",0.511,rank 1
+8,answerable,Who do I email about a billing problem?,support_contacts.txt,"support_contacts.txt,working_hours.txt,support_contacts.txt",0.168,rank 1
+9,not_available,Does Zenora Retail offer a student discount?,,"pricing.txt,pricing.txt,working_hours.txt",0.241,PASSED TO MODEL
+10,not_available,What is the CEO's name?,,"leave_policy.txt,leave_policy.txt,working_hours.txt",0.162,PASSED TO MODEL
+11,not_available,Can I pay with cryptocurrency?,,"working_hours.txt,working_hours.txt,working_hours.txt",0.0,abstained
+12,not_available,How many stores does Zenora have in Kerala?,,"working_hours.txt,working_hours.txt,working_hours.txt",0.277,PASSED TO MODEL
+13,multi_turn,Tell me about Silver membership.,pricing.txt,"pricing.txt,pricing.txt,pricing.txt",0.318,rank 1
+13,multi_turn,Tell me about Silver membership. And how do I upgrade it to Gold?,pricing.txt,"pricing.txt,pricing.txt,pricing.txt",0.405,rank 1
+14,multi_turn,What is the express delivery fee?,delivery_policy.txt,"delivery_policy.txt,delivery_policy.txt,delivery_policy.txt",0.375,rank 1
+14,multi_turn,What is the express delivery fee? Is it available in Madurai?,delivery_policy.txt,"delivery_policy.txt,delivery_policy.txt,delivery_policy.txt",0.42,rank 1
+15,multi_turn,How many days of paid leave do I get?,leave_policy.txt,"leave_policy.txt,leave_policy.txt,leave_policy.txt",0.364,rank 1
+15,multi_turn,How many days of paid leave do I get? How many can I carry over?,leave_policy.txt,"leave_policy.txt,leave_policy.txt,leave_policy.txt",0.364,rank 1

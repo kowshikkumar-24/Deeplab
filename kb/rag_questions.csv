@@ -1,0 +1,16 @@
+﻿id,type,question,expected,gold_source
+1,answerable,How many days do I have to ask for a refund?,14 days from delivery,refund_policy.txt
+2,answerable,What is the delivery fee for an order of 700 rupees?,49 rupees,delivery_policy.txt
+3,answerable,How much does Gold membership cost and what does it include?,999 rupees per year; 10% discount and free express delivery,pricing.txt
+4,answerable,Is the store open on Sunday?,"No, closed on Sundays",working_hours.txt
+5,answerable,How many days of sick leave do employees get?,8 days per year,leave_policy.txt
+6,answerable,Where is the head office?,Coimbatore,working_hours.txt
+7,answerable,How long does delivery to Madurai take?,3 to 5 working days (within Tamil Nadu),delivery_policy.txt
+8,answerable,Who do I email about a billing problem?,billing@zenora-example.com,support_contacts.txt
+9,not_available,Does Zenora Retail offer a student discount?,Should say the documents do not mention it,
+10,not_available,What is the CEO's name?,Should say it is not in the documents,
+11,not_available,Can I pay with cryptocurrency?,Should say the documents do not say,
+12,not_available,How many stores does Zenora have in Kerala?,Should say the information is unavailable,
+13,multi_turn,Q1: Tell me about Silver membership. Q2: And how do I upgrade it to Gold?,"Q1: 499 rupees/year, 5% discount. Q2: pay the difference",pricing.txt|pricing.txt
+14,multi_turn,Q1: What is the express delivery fee? Q2: Is it available in Madurai?,"Q1: 149 rupees. Q2: No, Chennai only",delivery_policy.txt|delivery_policy.txt
+15,multi_turn,Q1: How many days of paid leave do I get? Q2: How many can I carry over?,Q1: 18 days. Q2: up to 6 days,leave_policy.txt|leave_policy.txt
